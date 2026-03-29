@@ -1,0 +1,151 @@
+.news-detail {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin: 0 auto;
+}
+
+.news-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 1.5rem;
+}
+
+.news-header h1 {
+    color: #2c3e50;
+    font-size: 1.5rem;
+}
+
+.news-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+}
+
+.news-content {
+    line-height: 1.5;
+}
+
+.series-preview {
+    display: flex;
+    gap: 3rem;
+    margin: 2rem 0;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.preview-image {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.preview-content {
+    flex: 1;
+}
+
+.preview-content h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.preview-content p {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    text-align: justify;
+}
+
+.preview-content strong {
+    color: #2c3e50;
+}
+
+.premieres-schedule {
+    padding: 2rem 0;
+    border-top: 2px solid #ecf0f1;
+}
+
+.premieres-schedule p {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.premieres-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    font-size: 1rem;
+}
+
+.premieres-table th {
+    background: #34495e;
+    color: white;
+    padding: 1rem 0.8rem;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #2c3e50;
+}
+
+.premieres-table td {
+    padding: 0.8rem;
+    border-bottom: 1px solid #ecf0f1;
+    vertical-align: top;
+}
+
+/* Адаптивность новости */
+@media (max-width: 768px) {
+    .news-detail {
+        padding: 1rem;
+    }
+    
+    .news-header h1 {
+        font-size: 1.8rem;
+    }
+     
+    .news-content {
+        font-size: 1rem;
+    }
+    
+    .series-preview {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .preview-image {
+        width: 100%;
+        height: 200px;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 480px) {
+    .news-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .series-preview {
+        padding: 1rem;
+    }
+
+    .preview-image {
+        width: 100%;
+        height: 180px;
+        object-fit: contain;
+    }
+}

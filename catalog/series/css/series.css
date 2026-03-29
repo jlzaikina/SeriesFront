@@ -1,0 +1,206 @@
+.series-detail {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.series-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr 280px;
+    gap: 2rem;
+    align-items: start;
+}
+
+.series-poster {
+    background: #f8f9fa;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: all 0.3s;
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+}
+
+.poster-image {
+    width: 100%;
+    height: 350px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+.series-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.series-header h1 {
+    color: #2c3e50;
+    font-size: 2.5rem;
+}
+
+.content-article {
+    line-height: 1.8;
+}
+
+.content-article h2 {
+    color: #2c3e50;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.plot-text {
+    text-align: justify;
+    margin-bottom: 1rem;
+}
+
+.plot-text:last-child {
+    margin-bottom: 0;
+}
+
+
+.series-info-sidebar {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 8px;
+    top: 100px;
+}
+
+.info-item {
+    margin-bottom: 1.5rem;
+}
+
+.info-item:last-child {
+    margin-bottom: 0;
+}
+
+.info-item h3 {
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    font-size: 1.2rem;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.3rem;
+}
+
+.info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-list li {
+    padding: 0.3rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.info-list li:last-child {
+    border-bottom: none;
+}
+
+.info-item p {
+    margin: 0;
+    font-weight: 500;
+    color: #2c3e50;
+}
+.add-to-favorites {
+    padding: 0.5rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+    margin-bottom: 20px;
+}
+
+.add-to-favorites:hover {
+    background: #2980b9;
+}
+
+.add-to-favorites.active {
+    background: #27ae60;
+}
+
+.add-to-favorites.active:hover {
+    background: #219a52;
+}
+
+@media (max-width: 1200px) {
+    .series-layout {
+        grid-template-columns: 250px 1fr 250px;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .series-layout {
+        grid-template-columns: 250px 1fr;
+    }
+    
+    .series-info-sidebar {
+        grid-column: 1 / -1;
+        position: static;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .series-detail {
+        padding: 1rem;
+    }
+    
+    .series-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .series-poster {
+        text-align: center;
+    }
+    
+    .poster-image {
+        max-width: 250px;
+        height: 350px;
+    }
+    
+    .series-header h1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+    
+    .series-meta {
+        justify-content: center;
+    }
+    
+    .series-info-sidebar {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .series-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .poster-image {
+        max-width: 200px;
+        height: 300px;
+    }
+    
+    .series-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+    
+    .plot-section h2 {
+        font-size: 1.3rem;
+    }
+    
+    .series-info-sidebar {
+        padding: 1rem;
+    }
+}

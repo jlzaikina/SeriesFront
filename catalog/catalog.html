@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог сериалов - СериалГид</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header-footer.css">
+    <link rel="stylesheet" href="css/catalog.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">СериалГид</a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="../news.html" class="nav-link">Новости</a></li>
+                        <li class="nav-item"><a href="catalog.html" class="nav-link active">Каталог</a></li>
+                        <li class="nav-item"><a href="../profile.html" class="nav-link">Мой раздел</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+            <div class="catalog-container">
+                <aside class="filters-sidebar">
+                    <p>Фильтры</p>
+                    
+                    <div class="filter-group">
+                        <p>Жанр</p>
+                        <select class="filter-select" id="genre-filter">
+                            <option value="">Все жанры</option>
+                            <option value="Драма">Драма</option>
+                            <option value="Комедия">Комедия</option>
+                            <option value="Фэнтези">Фэнтези</option>
+                            <option value="Детектив">Детектив</option>
+                            <option value="Триллер">Триллер</option>
+                            <option value="Романтика">Романтика</option>
+                            <option value="Фантастика">Фантастика</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <p>Год выпуска:</p>
+                        <div class="year-range">
+                            <input type="number" id="year-from" placeholder="От" min="1900" max="2026">
+                            <input type="number" id="year-to" placeholder="До" min="1900" max="2026">
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group" id="country-filter">
+                        <p>Страна</p>
+                        <select class="filter-select">
+                            <option value="">Все страны</option>
+                            <option value="США">США</option>
+                            <option value="Великобритания">Великобритания</option>
+                            <option value="Россия">Россия</option>
+                            <option value="Корея">Корея</option>
+                            <option value="Япония">Япония</option>
+                            <option value="Германия">Германия</option>
+                            <option value="Франция">Франция</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <p>Рейтинг</p>
+                        <select class="filter-select" id="rating-filter">
+                            <option value="">Любой рейтинг</option>
+                            <option value="9.0">Выше 9.0</option>
+                            <option value="8.0">Выше 8.0</option>
+                            <option value="7.0">Выше 7.0</option>
+                            <option value="6.0">Выше 6.0</option>
+                        </select>
+                    </div>
+                </aside>
+
+                <div class="catalog-content">
+                    <div class="search-box">
+                        <form class="search-form">
+                            <input type="text" id="search-input" class="search-input" placeholder="Поиск сериалов...">
+                            <button type="submit" class="search-btn">Найти</button>
+                        </form>
+                        <div class="search-suggestions" id="search-suggestions"></div>
+                    </div>
+
+                    <div class="series-grid">
+                        
+                    </div>
+                    <div class="load-more">
+                        <button class="load-more-btn">
+                            Загрузить еще
+                        </button>
+                        <a href="add_series.html" class="add-series-btn">
+                            Добавить сериал
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="../index.html" class="footer-logo">СериалГид</a>
+                <div class="footer-contacts">
+                    <ul class="contacts-list">
+                        <li>+79037777777</li>
+                        <li>info@series.ru</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="js/filter.js"></script>
+<script src="js/search.js"></script>
+</html>

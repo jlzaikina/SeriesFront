@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новости - СериалГид</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/news.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">СериалГид</a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="news.html" class="nav-link active">Новости</a></li>
+                        <li class="nav-item"><a href="catalog/catalog.html" class="nav-link">Каталог</a></li>
+                        <li class="nav-item"><a href="profile.html" class="nav-link">Мой раздел</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="news-detail">
+                <div class="news-header">
+                    <h1>Самые ожидаемые премьеры 2026 года: будущее телевидения уже близко</h1>
+                </div>
+
+                <section class="news-content">
+                    <!-- Эти статьи остаются без изменений -->
+                    <article class="series-preview">
+                        <img src="img/news1.png" alt="Дьявол носит Prada 2" class="preview-image">
+                        <div class="preview-content">
+                            <h2>Дьявол носит Prada 2</h2>
+                            <p><strong>Премьера:</strong> апрель 2026</p>
+                            <p>В продолжении на экраны вернутся основные актеры из первой части: Мерил Стрип,
+                                Энн Хэтэуэй, Эмили Блант и Стэнли Туччи...</p>
+                        </div>
+                    </article>
+
+                    <article class="series-preview">
+                        <img src="img/news2.png" alt="СуперГерл" class="preview-image">
+                        <div class="preview-content">
+                            <h2>СуперГерл</h2>
+                            <p><strong>Премьера:</strong> июнь 2026</p>
+                            <p>Кара Зор-Эл, известная как Супергерл и кузина Супермена, возвращается на экраны...</p>
+                        </div>
+                    </article>
+
+                    <article class="series-preview">
+                        <img src="img/news3.png" alt="Человек-паук: Совершенно новый день" class="preview-image">
+                        <div class="preview-content">
+                            <h2>Человек-паук: Совершенно новый день</h2>
+                            <p><strong>Премьера:</strong> июль 2026</p>
+                            <p>После многих лет слухов о проекте под рабочим названием «Человек-паук 4»...</p>
+                        </div>
+                    </article>
+                </section>
+
+                <div class="premieres-schedule">
+                    <p>Полное расписание выхода самых ожидаемых сериалов 2026 года</p>
+
+                    <div class="table-container">
+                        <table class="premieres-table">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Сериал</th>
+                                    <th scope="col">Платформа</th>
+                                    <th scope="col">Дата премьеры</th>
+                                    <th scope="col">Жанр</th>
+                                    <th scope="col">Статус</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- УБИРАЕМ все строки из tbody - они будут загружаться через AJAX -->
+                                <!-- <tr> ... </tr> - все удалить -->
+                            </tbody>
+                        </table>
+                        
+                        <!-- Добавляем индикатор загрузки (опционально) -->
+                        <div id="loading" style="text-align: center; padding: 20px; display: none;">
+                            Загрузка...
+                        </div>
+                        
+                        <!-- Добавляем сообщение об ошибке (опционально) -->
+                        <div id="error-message" style="color: red; text-align: center; padding: 20px; display: none;">
+                            Ошибка загрузки данных
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">СериалГид</div>
+                <div class="footer-contacts">
+                    <ul class="contacts-list">
+                        <li>+79037777777</li>
+                        <li>info@series.ru</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключаем JS в конце body -->
+    <script src="js/news.js"></script>
+</body>
+
+</html>

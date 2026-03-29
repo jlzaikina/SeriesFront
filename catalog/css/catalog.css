@@ -1,0 +1,339 @@
+
+.catalog-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+
+.filters-sidebar {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 100px;
+}
+
+.filters-sidebar p {
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.filter-group {
+    margin-bottom: 2rem;
+}
+
+.filter-group p {
+    margin-bottom: 0.8rem;
+    color: #34495e;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.filter-select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ecf0f1;
+    border-radius: 6px;
+    background: white;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.filter-select:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.catalog-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.search-box {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.search-form {
+    display: flex;
+    gap: 1rem;
+}
+
+.search-box {
+    position: relative;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    /* Добавляем это */
+    display: flex;
+    flex-direction: column;
+}
+
+.search-form {
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    /* Добавляем это */
+    width: 100%;
+}
+
+.search-input {
+    flex: 1;
+    padding: 0.8rem 1rem;
+    border: 2px solid #ecf0f1;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.search-btn {
+    padding: 0.8rem 1.5rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+    background: #2980b9;
+}
+
+.search-suggestions {
+    position: absolute;
+    top: 100%; /* Это поместит подсказки прямо под формой */
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ecf0f1;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    max-height: 250px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    /* Убедимся, что подсказки внутри контейнера */
+    margin-top: -1px; /* Убираем зазор между полем и подсказками */
+}
+
+.search-suggestions.show {
+    display: block;
+}
+
+.suggestion-item {
+    padding: 0.8rem 1rem;
+    cursor: pointer;
+    border-bottom: 1px solid #f8f9fa;
+    transition: background-color 0.2s;
+    font-size: 1rem;
+}
+
+.suggestion-item:hover,
+.suggestion-item.active {
+    background: #f8f9fa;
+}
+
+.suggestion-item:last-child {
+    border-bottom: none;
+}
+
+.no-suggestions {
+    padding: 1rem;
+    text-align: center;
+    color: #999;
+    font-style: italic;
+}
+.series-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.series-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.series-card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.series-image {
+    width: 100%;
+    height: 350px;
+    margin-top: 20px;
+    object-fit: contain;
+}
+
+.series-info p {
+    padding: 1rem;
+    font-size: 1.2rem;
+    color: #2c3e50;
+    text-align: center;
+    font-weight: bold;
+}
+
+.load-more {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.load-more-btn {
+    padding: 1rem 2rem;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.load-more-btn:hover:not(:disabled) {
+    background: #2980b9;
+}
+
+.load-more-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    display: none;
+}
+
+.add-series-btn {
+    padding: 1rem 1.5rem;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1rem;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.add-series-btn:hover {
+    background: #2980b9;
+}
+
+.year-range {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.year-range input[type="number"] {
+    flex: 1;
+    padding: 0.8rem;
+    border: 2px solid #ecf0f1;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.year-range input[type="number"]::-webkit-outer-spin-button,
+.year-range input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.year-range input[type="number"]:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.year-range input[type="number"]::placeholder {
+    color: #bdc3c7;
+    font-size: 0.95rem;
+}
+
+
+/* Адаптивность каталога */
+@media (max-width: 1024px) {
+    .catalog-container {
+        grid-template-columns: 250px 1fr;
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .catalog-container {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "filters"
+            "content";
+    }
+    
+    .filters-sidebar {
+        position: static;
+        grid-area: filters;
+        order: 1;
+    }
+    
+    .catalog-content {
+        grid-area: content;
+        order: 2;
+    }
+    
+    .series-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    
+    .series-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 480px) {
+    .filters-sidebar {
+        padding: 1rem;
+    }
+    
+    .filter-group {
+        margin-bottom: 1rem;
+    }
+    
+    .series-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+    
+    .series-image {
+        height: 180px;
+    }
+    
+    .search-form {
+        flex-direction: column;
+    }
+    
+    .search-btn {
+        width: 100%;
+    }
+}

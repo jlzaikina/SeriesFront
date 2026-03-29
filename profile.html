@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой раздел - СериалГид</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/header-footer.css">
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">СериалГид</a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+                        <li class="nav-item"><a href="catalog/catalog.html" class="nav-link">Каталог</a></li>
+                        <li class="nav-item"><a href="profile.html" class="nav-link active">Мой раздел</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="profile-section">
+                <div class="profile-layout">
+                    <aside class="profile-sidebar">
+                        <div class="sidebar-content">
+                            <div class="stat-card">
+                                <div class="stat-icon">⏰</div>
+                                <p class="stat-number" id="total-count">2</p>
+                                <p class="stat-label">в избранном</p>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">📺</div>
+                                <p class="stat-number" id="watching-count">1</p>
+                                <p class="stat-label">смотрю сейчас</p>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">✅</div>
+                                <p class="stat-number" id="completed-count">0</p>
+                                <p class="stat-label">просмотрено</p>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <div class="profile-content">
+                        <div class="favorite-item" data-series-id="add14d8f-130b-44ad-82e5-f9a1c659f23b">
+                            <img src="catalog/img/008.jpg" alt="Игра престолов" class="series-thumb">
+                            <div class="item-details">
+                                <p class="series-title">Игра престолов</p>
+                                <p class="series-description">
+                                    Эпическая фэнтези-сага о борьбе за Железный трон Семи Королевств. Сюжет
+                                    американского телесериала
+                                    строится на политических интригах и борьбе за власть в выдуманном мире Вестероса.
+                                </p>
+                                <div class="series-status">
+                                    <p class="status planned">В планах</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="favorite-item" data-series-id="9ad12f55-7147-4fe2-bca3-a4d0bdcf567b">
+                            <img src="catalog/img/001.jpg" alt="Во все тяжкие" class="series-thumb">
+                            <div class="item-details">
+                                <p class="series-title">Во все тяжкие</p>
+                                <p class="series-description">
+                                    Школьный учитель химии Уолтер Уайт узнаёт, что болен неоперабельным раком лёгких.
+                                    Чтобы обеспечить финансовое будущее семьи, он решает применить свои знания.
+                                    Для этого он привлекает своего бывшего ученика Джесси Пинкмана. </p>
+                                <div class="series-status">
+                                    <p class="status watching">Смотрю</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">СериалГид</div>
+                <div class="footer-contacts">
+                    <ul class="contacts-list">
+                        <li>+79037777777</li>
+                        <li>info@series.ru</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="js/profile.js"></script>
+</body>
+
+</html>

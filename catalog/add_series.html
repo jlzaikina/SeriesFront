@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добавить сериал - СериалГид</title>
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/header-footer.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">СериалГид</a>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="../news.html" class="nav-link">Новости</a></li>
+                        <li class="nav-item"><a href="catalog.html" class="nav-link">Каталог</a></li>
+                        <li class="nav-item"><a href="../profile.html" class="nav-link">Мой раздел</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="form-section">
+                <p class="form-description">Заполните форму для добавления сериала в каталог</p>
+
+                <form id="addSeriesForm" class="series-form" novalidate>
+                    <!-- Поле 1 - Название сериала -->
+                    <div class="form-group">
+                        <label for="title" class="form-label">Название сериала *</label>
+                        <input type="text" id="title" name="title" class="form-input"
+                            placeholder="Введите название сериала">
+                        <div class="form-hint">Только буквы, цифры и пробелы. От 2 до 100 символов</div>
+                        <div class="error-message" id="title-error"></div>
+                    </div>
+
+                    <!-- Поле 2 - Жанры -->
+                    <div class="form-group">
+                        <label for="genres" class="form-label">Жанры *</label>
+                        <input type="text" id="genres" name="genres" class="form-input"
+                            placeholder="Драма, Комедия, Детектив">
+                        <div class="form-hint">Через запятую. Только буквы и запятые</div>
+                        <div class="error-message" id="genres-error"></div>
+                    </div>
+
+                    <!-- Поле 3 - Год выхода -->
+                    <div class="form-group">
+                        <label for="year" class="form-label">Год выхода *</label>
+                        <input type="number" id="year" name="year" class="form-input" placeholder="2024" min="1950"
+                            max="2030">
+                        <div class="form-hint">Целое число от 1950 до 2030</div>
+                        <div class="error-message" id="year-error"></div>
+                    </div>
+
+                    <!-- Поле 4 - Количество сезонов -->
+                    <div class="form-group">
+                        <label for="seasons" class="form-label">Количество сезонов *</label>
+                        <input type="number" id="seasons" name="seasons" class="form-input" placeholder="1" min="1"
+                            max="50">
+                        <div class="form-hint">Целое число от 1 до 50</div>
+                        <div class="error-message" id="seasons-error"></div>
+                    </div>
+
+                    <!-- Поле 5 - Продолжительность серий -->
+                    <div class="form-group">
+                        <label for="duration" class="form-label">Продолжительность серий *</label>
+                        <input type="number" id="duration" name="duration" class="form-input" placeholder="45" min="5"
+                            max="180">
+                        <div class="form-hint">Целое число от 5 до 180 минут</div>
+                        <div class="error-message" id="duration-error"></div>
+                    </div>
+
+                    <!-- Поле 6 - Режиссер -->
+                    <div class="form-group">
+                        <label for="director" class="form-label">Режиссер *</label>
+                        <input type="text" id="director" name="director" class="form-input" placeholder="Винс Гиллиган">
+                        <div class="form-hint">Фамилия и имя режиссера через пробел</div>
+                        <div class="error-message" id="director-error"></div>
+                    </div>
+
+                    <!-- Поле 7 - В главных ролях -->
+                    <div class="form-group">
+                        <label for="cast" class="form-label">В главных ролях *</label>
+                        <textarea id="cast" name="cast" class="form-textarea"
+                            placeholder="Брайан Крэнстон, Аарон Пол, Анна Ганн" rows="3"></textarea>
+                        <div class="form-hint">Через запятую. Только буквы и запятые</div>
+                        <div class="error-message" id="cast-error"></div>
+                    </div>
+
+                    <!-- Поле 8 - Рейтинг -->
+                    <div class="form-group">
+                        <label for="rating" class="form-label">Рейтинг IMDb *</label>
+                        <input type="text" id="rating" name="rating" class="form-input" placeholder="8.5">
+                        <div class="form-hint">Число от 0.1 до 10.0 с одной цифрой после точки</div>
+                        <div class="error-message" id="rating-error"></div>
+                    </div>
+
+                    <!-- Поле 9 - Страна производства -->
+                    <div class="form-group">
+                        <label for="country" class="form-label">Страна производства *</label>
+                        <input type="text" id="country" name="country" class="form-input" placeholder="США">
+                        <div class="form-hint">Только буквы русского или английского алфавита</div>
+                        <div class="error-message" id="country-error"></div>
+                    </div>
+
+                    <!-- Поле 10 - Ссылка на постер -->
+                    <div class="form-group">
+                        <label for="poster" class="form-label">Постер (имя файла)</label>
+                        <input type="text" id="poster" name="poster" class="form-input" 
+                             placeholder="001.jpg">
+                        <div class="form-hint">Имя файла изображения в папке catalog/img/ (например, 001.jpg)</div>
+                        <div class="error-message" id="poster-error"></div>
+                    </div>
+
+                    <!-- Поле 11 - Описание -->
+                    <div class="form-group">
+                        <label for="description" class="form-label">Описание сюжета *</label>
+                        <textarea id="description" name="description" class="form-textarea"
+                            placeholder="Опишите сюжет сериала..." rows="4"></textarea>
+                        <div class="form-hint">От 50 до 2000 символов</div>
+                        <div class="error-message" id="description-error"></div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">Добавить сериал</button>
+                        <button type="reset" class="reset-btn">Очистить форму</button>
+                    </div>
+                </form>
+
+                <div id="form-errors" class="form-errors"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">КиноПоиск Сериалов</div>
+                <div class="footer-contacts">
+                    <ul class="contacts-list">
+                        <li>+79037777777</li>
+                        <li>info@series.ru</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/form-validation.js"></script>
+</body>
+
+</html>

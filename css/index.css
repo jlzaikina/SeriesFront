@@ -1,0 +1,128 @@
+.simple-carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin: 1rem 0;
+}
+
+.carousel-track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.carousel-slide {
+    flex: 0 0 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.carousel-text {
+    color: white;
+    max-width: 800px;
+    margin-top: 26rem;
+}
+
+.carousel-text p {
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.popular {
+    margin-top: 2rem;
+}
+
+.popular p {
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.series-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.2rem;
+}
+
+.series-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+    text-decoration: none;
+    color: inherit;
+}
+
+.series-card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.series-image {
+    width: 100%;
+    height: 350px;
+    margin-top: 20px;
+    object-fit: contain;
+}
+
+.series-card p {
+    padding: 1rem;
+    font-size: 1.2rem;
+    color: #2c3e50;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .simple-carousel {
+        height: 300px;
+    }
+    
+    .carousel-text p {
+        font-size: 1rem;
+    }
+    
+    .series-image {
+        height: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+     .simple-carousel {
+        height: 250px;
+    }
+    
+    
+    .series-grid {
+        grid-template-columns: 1fr;
+    }
+}
